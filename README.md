@@ -5,7 +5,7 @@
 
 
 <!-- Heading -->
-<h1 align="center">Hi 👋, I'm Raj Kishore Rout</h1>
+<h1 align="center">Hi 👋, I'm RajKishor Rout</h1>
 <h3 align="center">A passionate Web Developer from India</h3>
 
 <br>
